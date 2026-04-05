@@ -1,0 +1,15 @@
+# Blender backups
+*.blend1
+*.blend2
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Optional: uncomment if blend/mp4 are too large for GitHub (use Releases or Drive instead)
+# *.blend
+# *.mp4
+# *.fbx
